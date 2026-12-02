@@ -2,7 +2,7 @@
 
 A .NET 8.0 microservices-based online bookstore application designed for Microsoft Azure.
 
-![Architecture Diagram](docs/readit_architecture.png)
+![Architecture Diagram](resources/readit_architecture.png)
 
 ## Features
 
